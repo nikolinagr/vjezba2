@@ -5,12 +5,9 @@ std::cout << "Unesi 2 broja";
 std::cin >> a >> b ;
 
 int zbroj = a+b;
-int sredina = (a+b)/2;
+double sredina = (a+b)/2.0;
 
-bool usporedba; 
-    if (a<b){
-        usporedba = true;
-    }
+bool usporedba = a<b;
     std::cout << std::boolalpha;
     std::cout << zbroj << "\n" << sredina << " \n" << usporedba;
     return 0;
